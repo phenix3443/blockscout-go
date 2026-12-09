@@ -1,0 +1,16 @@
+{
+  "title": "blockscout-go",
+  "description": "Go repository initialized with a Go .gitignore and the MIT license.",
+  "navigation": {
+    "Overview": "#overview",
+    "License": "#license",
+    "Support": "#support"
+  },
+  "badges": [
+    {
+      "label": "License: MIT",
+      "url": "LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/blockscout-go"
+    }
+  ]
+}
